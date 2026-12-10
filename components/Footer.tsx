@@ -15,6 +15,7 @@ const NAV_COLUMNS = [
       { label: "Projects",  href: "/projects"  },
       { label: "About",     href: "/about"     },
       { label: "Contact",   href: "/contact"   },
+      { label: "Brand Assets", href: "/studio" },
     ],
   },
   {

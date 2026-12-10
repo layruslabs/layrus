@@ -1,6 +1,11 @@
 import type { NextConfig } from "next";
 
 const nextConfig: NextConfig = {
+  // The studio assets are read from disk by the route handler rather than
+  // imported, so Vercel needs to be told to trace them into that function.
+  outputFileTracingIncludes: {
+    "/studio/assets/*": ["./private/brand-assets/**/*"],
+  },
   async redirects() {
     return [
       // The project was renamed after it shipped, so the old case-study URL is

@@ -8,7 +8,7 @@ export default function robots(): MetadataRoute.Robots {
         // standard web crawlers
         userAgent: "*",
         allow: "/",
-        disallow: ["/api/"],
+        disallow: ["/api/", "/studio"],
       },
       {
         // AI crawlers — explicitly welcome so LLMs can index and cite Layrus
@@ -24,7 +24,7 @@ export default function robots(): MetadataRoute.Robots {
           "YouBot",
         ],
         allow: "/",
-        disallow: ["/api/"],
+        disallow: ["/api/", "/studio"],
       },
     ],
     sitemap: `${BASE_URL}/sitemap.xml`,

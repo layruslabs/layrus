@@ -23,14 +23,25 @@ export default function PrivacyPage() {
 
         <h2>What this site stores</h2>
         <p>
-          One thing: whether you have chosen the light or the dark theme. That
-          preference is kept in your own browser&rsquo;s local storage and is
-          never sent to us. Clearing your browser data removes it.
+          For ordinary visitors, one thing: whether you have chosen the light or
+          the dark theme. That preference is kept in your own browser&rsquo;s
+          local storage and is never sent to us. Clearing your browser data
+          removes it. The private brand studio adds one session cookie after
+          sign-in, described below.
+        </p>
+
+        <h2>The brand studio</h2>
+        <p>
+          The private brand asset library at <code>/studio</code> is for Layrus
+          Labs use. After a correct password, it sets one HttpOnly session
+          cookie that keeps the studio open for two hours. The cookie contains
+          no personal data and is not used for analytics or advertising. It is
+          cleared when you sign out, or when the studio password changes.
         </p>
 
         <h2>What this site does not do</h2>
         <ul>
-          <li>It sets no cookies.</li>
+          <li>It sets no advertising or analytics cookies.</li>
           <li>It runs no analytics and no advertising or tracking scripts.</li>
           <li>It loads nothing from third-party advertising networks.</li>
           <li>It does not build a profile of you or your visit.</li>
