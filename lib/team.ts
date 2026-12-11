@@ -39,13 +39,6 @@ export const TEAM: Person[] = [
     linkedin: "https://linkedin.com/in/jvcbyte",
   },
   {
-    name: "Goodness Iroegbu",
-    role: "Chief Marketing Officer",
-    bio: "Runs how Layrus is found and understood — the site, the case studies, and the work that turns interest into a conversation rather than a bounce.",
-    photo: "/team/iroegbu-goodness.jpg",
-    focus: ["Positioning", "Content", "Pipeline"],
-  },
-  {
     name: "Chidinma Okonkwo",
     role: "Company Secretary",
     bio: "Keeps the company's records, registrations and contracts in order — the paperwork procurement teams ask for, and the reason onboarding does not stall in a vendor queue.",
